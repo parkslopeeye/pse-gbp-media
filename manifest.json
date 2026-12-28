@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:03:53.258Z",
+  "updatedAt": "2026-12-28T16:06:29.849Z",
   "images": [
     {
       "id": "spring-fall-eye-allergies-01",
@@ -8,7 +8,10 @@
       "path": "library/spring-fall-eye-allergies-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/1d2a000e8fd948d0939d7c4d207991047763fad0/library/spring-fall-eye-allergies-01.jpg",
       "sha256": "afdce7f006ddebda9b430d46e769d233c2d0baf5c25cd6047ebda5cc036097e6",
-      "description": "Woman walking comfortably under blooming Brooklyn cherry blossoms in spring sunlight"
+      "description": "Woman walking comfortably under blooming Brooklyn cherry blossoms in spring sunlight",
+      "seasons": [
+        "spring"
+      ]
     },
     {
       "id": "annual-comprehensive-exam-retinal-01",
@@ -16,7 +19,12 @@
       "path": "library/annual-comprehensive-exam-retinal-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/8ad86df03100d80446c6cc29eb59150afc2499f7/library/annual-comprehensive-exam-retinal-01.jpg",
       "sha256": "f604dfa5e1d8eee92423d3daeb4ed1efc32211e1255d947f54422979fd84ddaa",
-      "description": "Smiling woman in glasses walking down a sunlit Park Slope brownstone street with morning coffee"
+      "description": "Smiling woman in glasses walking down a sunlit Park Slope brownstone street with morning coffee",
+      "seasons": [
+        "winter",
+        "fall",
+        "spring"
+      ]
     },
     {
       "id": "dmv-vision-registry-annual-exam-01",
@@ -24,7 +32,10 @@
       "path": "library/dmv-vision-registry-annual-exam-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/5bc6b1b66f2b3c641f0a15cdf0f85021c4ebb2de/library/dmv-vision-registry-annual-exam-01.jpg",
       "sha256": "de4ac2cf9e44e18a1dc4d44b906428ae7d14b820ff2eb7913b3c0e6c1d9bcc19",
-      "description": "Driver in glasses on a leafy Brooklyn brownstone street in morning light"
+      "description": "Driver in glasses on a leafy Brooklyn brownstone street in morning light",
+      "seasons": [
+        "any"
+      ]
     },
     {
       "id": "dry-eye-seasonal-relief-01",
@@ -32,7 +43,10 @@
       "path": "library/dry-eye-seasonal-relief-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/634b6a0dfe91643b5edf6eaf445875fff265d1d4/library/dry-eye-seasonal-relief-01.jpg",
       "sha256": "085ce9a984c3d3d820c3022ee80aac304f5305ccb30c2b4a33a7ad8c4a05bd35",
-      "description": "Woman walking comfortably in Prospect Park winter sunlight"
+      "description": "Woman walking comfortably in Prospect Park winter sunlight",
+      "seasons": [
+        "winter"
+      ]
     },
     {
       "id": "contact-lens-exam-fittings-01",
@@ -40,7 +54,12 @@
       "path": "library/contact-lens-exam-fittings-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/89ac66c95d91d4820072e4c2366d316fa3bf0556/library/contact-lens-exam-fittings-01.jpg",
       "sha256": "72799b3aaa70d33f87fda07770d59310b5a5b5fec1e5537f3b8478626b09ba3b",
-      "description": "Runner pausing on a sunny Brooklyn park path in morning light"
+      "description": "Runner pausing on a sunny Brooklyn park path in morning light",
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ]
     },
     {
       "id": "digital-eye-strain-screen-habits-01",
@@ -48,7 +67,10 @@
       "path": "library/digital-eye-strain-screen-habits-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/087641bf8a1a6a1ee5ddda7159cb26cab655b96c/library/digital-eye-strain-screen-habits-01.jpg",
       "sha256": "7109084f490418cbabf6a4051172d2b303e372b49bfdfb2fc1adb32875ec712b",
-      "description": "Person resting eyes by looking out a sunlit Brooklyn apartment window away from laptop"
+      "description": "Person resting eyes by looking out a sunlit Brooklyn apartment window away from laptop",
+      "seasons": [
+        "any"
+      ]
     },
     {
       "id": "year-end-fsa-hsa-vision-benefits-01",
@@ -56,7 +78,10 @@
       "path": "library/year-end-fsa-hsa-vision-benefits-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/defbfa8f0ab8b31d2ced54b52a597d4e6bb50a5d/library/year-end-fsa-hsa-vision-benefits-01.jpg",
       "sha256": "3aa1105f7e990f4bcf66e1743340c077d1a8a51a070d922d871b86f5a54690cc",
-      "description": "Couple planning together over morning coffee at a bright kitchen table"
+      "description": "Couple planning together over morning coffee at a bright kitchen table",
+      "seasons": [
+        "any"
+      ]
     },
     {
       "id": "presbyopia-near-vision-01",
@@ -64,7 +89,10 @@
       "path": "library/presbyopia-near-vision-01.jpg",
       "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/3174ecd485ccd88fa9f63643a2cb5d6d3bfb892a/library/presbyopia-near-vision-01.jpg",
       "sha256": "6f2fbcb74496284efa65a67460676542885bd86da4a6b0df5bd787cc4fb6c6bd",
-      "description": "Woman in reading glasses enjoying a book by a sunny home window"
+      "description": "Woman in reading glasses enjoying a book by a sunny home window",
+      "seasons": [
+        "any"
+      ]
     }
   ]
 }
