@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:02:54.132Z",
+  "updatedAt": "2026-12-28T16:03:53.258Z",
   "images": [
+    {
+      "id": "spring-fall-eye-allergies-01",
+      "topicId": "spring-fall-eye-allergies",
+      "path": "library/spring-fall-eye-allergies-01.jpg",
+      "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/1d2a000e8fd948d0939d7c4d207991047763fad0/library/spring-fall-eye-allergies-01.jpg",
+      "sha256": "afdce7f006ddebda9b430d46e769d233c2d0baf5c25cd6047ebda5cc036097e6",
+      "description": "Woman walking comfortably under blooming Brooklyn cherry blossoms in spring sunlight"
+    },
+    {
+      "id": "annual-comprehensive-exam-retinal-01",
+      "topicId": "annual-comprehensive-exam-retinal",
+      "path": "library/annual-comprehensive-exam-retinal-01.jpg",
+      "url": "https://raw.githubusercontent.com/parkslopeeye/pse-gbp-media/8ad86df03100d80446c6cc29eb59150afc2499f7/library/annual-comprehensive-exam-retinal-01.jpg",
+      "sha256": "f604dfa5e1d8eee92423d3daeb4ed1efc32211e1255d947f54422979fd84ddaa",
+      "description": "Smiling woman in glasses walking down a sunlit Park Slope brownstone street with morning coffee"
+    },
     {
       "id": "dmv-vision-registry-annual-exam-01",
       "topicId": "dmv-vision-registry-annual-exam",
